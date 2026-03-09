@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Table</title>
+  </head>
+  <body>
+    <div>
+      <table>
+        <caption>
+          Membership Guideline in 2025
+        </caption>
+        <thead>
+          <tr>
+            <th scope="column" rowspan="2">Name</th>
+            <th scope="column" rowspan="2">Id</th>
+            <th scope="column" colspan="2">Membership Dates</th>
+            <th scope="column" rowspan="2">Balance</th>
+          </tr>
+          <tr>
+            <th scope="col">Joined</th>
+            <th scope="col">Canceled</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Rahul Tripathy</th>
+            <td>400</td>
+            <td><time datetime="2025-10-05">Oct 5,2025</time></td>
+            <td>n/a</td>
+            <td>100</td>
+          </tr>
+          <tr>
+            <th scope="row">Sahil Patel</th>
+            <td>401</td>
+            <td>n/a</td>
+            <td><time datetime="2025-10-06">Oct 6,2025</time></td>
+            <td>200</td>
+          </tr>
+          <tr>
+            <th scope="row">Amiya Sahoo</th>
+            <td>407</td>
+            <td><time datetime="2025-10-07">Oct 7,2025</time></td>
+            <td>n/a</td>
+            <td>300</td>
+          </tr>
+          <tr>
+            <th scope="row">Harish Pattanaik</th>
+            <td>502</td>
+            <td>n/a</td>
+            <td><time datetime="2025-10-10">Oct 10,2025</time></td>
+            <td>500</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th scope="row" colspan="4">Total Balance</th>
+            <td>1100</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </body>
+  <style>
+    table {
+      border: 2px solid rgb(140 140 140);
+    }
+
+    th,
+    td {
+      border: 1px solid rgb(160 160 160);
+    }
+  </style>
+</html>

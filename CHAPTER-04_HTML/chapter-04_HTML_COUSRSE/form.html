@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width  , initial-scale=1.0">
+    <meta name="description" content="This is a travel form for a trip">
+    <link rel="icon" type="image/x-icon" href="chapter-04_HTML_COUSRSE/favicon.ico">
+    <title>HTML FORM</title>
+</head> 
+<body>
+    <div>
+
+        <!-- Radio-Button -->
+
+        <h1>Travel Form for a trip</h1>
+        <form action="form.php"></form>
+        <input type="text" placeholder="Enter your name"><br>
+        
+        <label for="sectionida">
+        <input type="radio" value="section a" name="section" id="sectionida">Section A
+        </label>
+        <label for="sectionidb">
+            <input type="radio" value="section b" name="section" id="sectionidb">Section B
+            </label>
+        <label for="sectionidc">
+            <input type="radio" value="section c" name="section" id="sectionidc">Section C
+            </label>
+<br>
+
+<!-- check-Box -->
+
+<h2>what is your necessity</h2>
+            <label for="foodcanteena">
+                <input type="checkbox" name="canteen" id="foodcanteena" class="red">plate
+                </label><br>
+            <label for="foodcanteenb">
+                <input type="checkbox" name="canteen" id="foodcanteenb" class="red">Water
+                </label><br>
+            <label for="foodcanteenc">
+                <input type="checkbox" name="canteen" id="foodcanteenc" class="red">Food
+                </label><br>
+            <label for="foodcanteend">
+                <input type="checkbox" name="canteen" id="foodcanteend" class="red">All of the above
+                </label><br>
+
+                <!-- Email -->
+<h2>Need to Enter an E-mail-Id</h2>
+                <label for="emailid1">
+                    <input type="email"placeholder="Enter your email id" name="E-mail" id="emailid1"class="red">
+                </label><br>
+                <label for="emailid2">
+                    <input type="email"placeholder="Alternate email id" name="E-mail" id="emailid2"class="red">
+                </label><br>
+               
+                <!-- Date and Time -->
+
+                <h2>Enter your D-O-B</h2>
+                <label for="dateandtime">
+               <input type="datetime-local" name="Date&Time" id="dateandtime" class="red">
+            </label>
+<br>
+            <label for="datetime1">
+            <input type="datetime" name="Date time" id="datetime1" class="red">
+        </label><br>
+       
+            <textarea name="explain" id="explain" placeholder="Explain what you want to join" row="10"col="30"></textarea>
+            <br>
+            <h2>Select a Brand of Vehicle</h2>
+            <select name="car" id="car">
+                <option value="Select your Car">Select your Car</option>
+                <option value="BMW">BMW</option>
+                <option value="Audi">Audi</option>
+                <option value="Rolls-Royce">Rolls-Royce</option>
+                <option value="Fortuniro">Fortuniro</option>
+                <option value="no-car">No-Car</option>
+            </select>
+</div>
+</body>
+</html>

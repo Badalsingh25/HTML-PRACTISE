@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Badal's Web</title>
+</head>
+<body>
+    
+    <h1>LIST OF BOOK </h1> 
+    <h2>LIST OF BOOK </h2> 
+    <h3>LIST OF BOOK </h3> 
+    <h4>LIST OF BOOK </h4> 
+    <h5>LIST OF BOOK </h5> 
+    <h6>LIST OF BOOK </h6> 
+    <P><u>please,read books</u></P>
+
+    <!-- Example of absolute link -->
+    <a href='https://codewithharry.com'>click here to go CWH website</a>
+<hr>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa laborum ex enim ratione ea obcaecati, voluptate voluptatibus ducimus eveniet eum veniam voluptates, quos incidunt deserunt necessitatibus facere! Adipisci itaque in voluptatem a maxime sequi sit animi numquam, accusamus natus autem.</p>
+
+    <!-- Example of relative link -->
+    <a href="/this3.html">Go to this3</a>
+    <hr>
+
+    <!-- Image Tag -->
+     <img src="https://www.thewowstyle.com/wp-content/uploads/2015/01/nature-images..jpg" alt="Nature Image" width="121px"> <hr>
+      <img src="/image.jfif" alt="Nature Image" width="121px">
+ <hr>
+
+    <b>This is bold</b><br>
+    <i>This is Italic</i><br>
+    <u>This is underline</u><br>
+
+    <big>This is Big</big><br>
+    <small>This is SMall</small><hr>
+
+<!-- subscript and superscript tag -->
+ <p>CO<sub>2</sub></p>
+ <p>ax<sup>2</sup>+ bx +c</p>
+
+ <pre>
+ <b><h1>Palindrome Number Program in C</h1></b>
+Last Updated : 16 Aug, 2024
+Write a C program to check whether a given number is a palindrome or not. Palindrome numbers are those numbers which after reversing the digits equals the original number.
+
+Examples
+
+Input: 121
+Output: Yes
+Explanation: The number 121 remains the same when its digits are reversed.
+
+
+Input: 123
+Output: No
+Explanation: The number 123 does not remain the same when its digits are reversed.<br>
+<b>CODE:</b>
+
+// C Program to check if a number is a palindrome by
+// reversing the number
+#include <stdio.h>
+
+int reverseNum(int N) {
+  
+      // Function to store the reversed number
+    int rev = 0;
+    while (N > 0) {
+
+        // Extract the last digit
+        int dig = N % 10;
+
+        // Append the digit to the reversed number
+        rev = rev * 10 + dig;
+
+        // Remove the last digit
+        N /= 10;
+    }
+    return rev;
+}
+
+int isPalindrome(int N) {
+  
+    // Negative numbers are not palindromes
+    if (N < 0)
+        return 0;
+    return N == reverseNum(N);
+}
+
+int main() {
+    int N = 121;
+    if (isPalindrome(N)) {
+        printf("Yes\n");
+    }
+    else {
+        printf("No\n");
+    }
+    return 0;
+}
+
+
+</pre>
+
+</body>
+</html>
